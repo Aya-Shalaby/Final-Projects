@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aya Ibrahim | Contact</title>
+  <meta name="description" content="Contact Aya Ibrahim for project collaboration." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">AS</span>
+        <span>Aya Ibrahim</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="skills.html">Skills</a>
+        <a class="nav-link" href="projects.html">Projects</a>
+        <a class="nav-link" href="services.html">Services</a>
+        <a class="nav-link active" href="contact.html">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+      <section class="page-hero fade-in">
+        <span class="kicker">Contact</span>
+        <h1>Let’s create your next digital product.</h1>
+        <p>
+          Share your goals, timeline, and project type. I usually reply within one business day.
+        </p>
+      </section>
+
+      <section class="split">
+        <article class="contact-card fade-in delay-1">
+          <h2>Contact Details</h2>
+          <p><strong>Email:</strong> Aya Ibrahim@gmail.com</p>
+          <p><strong>Phone:</strong> +20 100 00 00 000</p>
+          <p><strong>Location:</strong> Cairo, Egypt</p>
+          <p><strong>Availability:</strong> Open for freelance and full-time opportunities</p>
+        </article>
+
+        <article class="contact-card fade-in delay-2">
+          <h2>Send a Message</h2>
+          <form class="contact-form" action="#" method="post">
+            <div>
+              <label for="name">Your Name</label>
+              <input id="name" name="name" type="text" placeholder="John Doe" required />
+            </div>
+            <div>
+              <label for="email">Email Address</label>
+              <input id="email" name="email" type="email" placeholder="john@email.com" required />
+            </div>
+            <div>
+              <label for="message">Project Brief</label>
+              <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+          </form>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span data-year></span> Aya Ibrahim. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
